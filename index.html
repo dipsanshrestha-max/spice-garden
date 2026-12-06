@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+<title>Spice garden resturant</title>
+<style>
+body{
+      margin=0;
+      font-family:Arial,sans-serif;
+      background-color:#fffaf3;
+}
+
+h1 {
+        color: #8b4513;
+        text-align: center;
+        margin-top: 100px;
+}
+
+p {
+    text-align: center;
+    font-size: 18px;
+   }
+header {
+      background-color:#241c18;
+      padding: 20px;
+      }
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+       }
+     nav h2 {
+            color:white;
+              }
+     nav ul {
+  
+           display: flex;
+             gap:25px;
+             list-style:none;
+           }
+
+     nav a {
+            color:white;
+            text-decoration:none;
+            font-size:16px;
+           }
+      .hero {
+       text-align: center;
+       padding: 60px 20px;
+       background-color: #6b3520;
+       color: white;
+        display: flex;
+         flex-direction: column;
+         align-items: center;
+}
+
+.hero h1 {
+   color: white;
+   font-size: 42px;
+   margin-top: 0;
+}
+ 
+.hero p {
+ font-size: 20px;
+   color: white;
+}
+
+.hero button {
+       background-color: #f4a641;
+       color: #241c18;
+       padding: 14px 28px:
+       border: none;
+       border-radius: 6px;
+       font-size: 16px;
+       cursor: pointer;
+        display: block;
+        margin: 20px auto o;
+}
+
+#about{
+      text-align: center;
+       padding: 60px 20px;
+       background-color: fffaf3;
+}  
+
+
+#about h2 {
+          color: #8b4513;
+          font-size: 32px;
+}
+
+#about p{
+         max-width: 650px;
+         margin: 20px auto;
+         line-height: 1.8;
+         color: #444;
+}
+.menu-item img{
+           width: 100%;
+height: 180px;
+object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.menu-item{
+width:250px;
+overflow: hidden;
+.menu-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu-item {
+    width: 250px;
+    flex: 0 0 250px;
+}
+
+.menu-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+  
+  .menu-item button {
+   background-color: #8B4513;
+   color:White;
+   border: none;
+   padding:10px 20px;
+   border-radius: 5px;
+   cursor: pointer;
+    font-size: 16px;
+}
+
+.menu-item button:hover{
+   background-color: #5C2E0B;
+}
+.footer {
+    background-color: #3b2115;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+.footer h2 {
+    color: #f5c16c;
+}
+.top-button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 25px;
+    background-color: #8B4513;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.about {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f5e6d3;
+    color: #3b2115;
+}
+
+.about h2 {
+    color: #8B4513;
+    font-size: 28px;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+}
+.whatsapp-btn {
+    display: inline-block;
+    background-color: #25D366;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.whatsapp-btn:hover {
+    background-color: #1da851;
+}
+
+@media (max-width: 600px) {
+
+nav ul {
+flex-direction: column;
+  text-align: center;
+}
+
+.menu-container {
+ flex-warp: warp;
+  justify-content: center;
+  }
+
+.menu-item {
+ width: 90%;
+  max-width: 300px;
+}
+
+.order forrm {
+width: 90px;
+box-sizing: border-box;
+}
+
+.about
+.contact {
+  paadding: 25px 15px:
+}
+}
+
+.menu-item {
+ transition: transform 0.3s ease , box-shadow 0.3s ease;
+}
+
+.menu-item:hover {
+transform: translateY(-8px);
+box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+flex-wrap: wrap;
+}
+
+.hero.logo-container img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+   flex-shrink: 0;
+}
+
+.hero img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+.hero .logo-container img {
+    width: 60px;
+    height: 60px;
+    max-width: 60px;
+    object-fit: contain;
+}
+
+#reviews {
+    padding: 50px 20px;
+    text-align: center;
+    background: #fff8f0;
+}
+
+#reviews h2 {
+    color: #6b3520;
+    margin-bottom: 25px;
+}
+
+#reviewForm {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#reviewForm input,
+#reviewForm select,
+#reviewForm textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#reviewForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#reviewForm button {
+    background: #6b3520;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#reviewList {
+    max-width: 600px;
+    margin: 30px auto;
+    text-align: left;
+}
+</style
+</head>
+
+
+<body>
+<header>
+<nav>
+<h2>SPICE GARDEN</h2>
+   
+   <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about ">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#contact">Contact</a></li>
+<li><a href="#order">Order</a></li>
+<li><a href="#contact">Contact</a></li>
+   </ul>
+   </nav>
+</header>
+<section class="hero">
+
+ <div class="logo-container">
+    <img src="logo.png" alt="Spice Garden Logo">
+    <h1>Spice Garden Restaurant</h1>
+</div>
+
+<p>Experience the taste of delicious food.</p>
+<button>Explore our Menu</button>
+</section>
+
+<section id="reviews">
+    <h2>Customer Reviews</h2>
+
+    <form id="reviewForm">
+        <input type="text" id="reviewName" placeholder="Your Name" required>
+
+        <select id="reviewRating" required>
+            <option value="">Select Rating</option>
+            <option value="5">⭐⭐⭐⭐⭐</option>
+            <option value="4">⭐⭐⭐⭐</option>
+            <option value="3">⭐⭐⭐</option>
+            <option value="2">⭐⭐</option>
+            <option value="1">⭐</option>
+        </select>
+
+        <textarea id="reviewText" placeholder="Write your review..." required></textarea>
+
+        <button type="submit">Submit Review</button>
+    </form>
+
+    <div id="reviewList"></div>
+</section>
+
+<section id="about">
+   <h2> About Our Resturant</h2>
+
+<p>
+Spice Garden is a place where delicious food
+meets great hospitality. we serve fresh food
+and create unforgettable dining experiences
+</p>
+</section>
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+        Welcome to Spice Garden Restaurant!
+        We serve delicious, fresh and tasty food
+        prepared with love. Our goal is to make
+        every meal special for our customers.
+    </p>
+</section>
+<section id="menu">
+    <h2>Our Special Menu</h2>
+
+
+
+    <div class="menu-container">
+
+        <div class="menu-item">
+            <h3>Chicken Momo</h3>
+            <p>Price: Rs 180</p>
+          <button onclick="selectFood('Chicken Momo')">
+    Order Now
+</button>     <img src="momo.jpg" alt="Chicken Momo">
+            <p>Delicious steamed chicken dumplings.</p>
+            <h4>Rs. 180</h4>
+        </div>
+
+        <div class="menu-item">
+            <h3>Chicken Biryani</h3>
+      <p>Price: Rs 350</p>
+           <button onclick="selectFood('Chicken Briyani')">
+    Order Now
+</button>
+<img src="briyani.jpg" alt="Chicken Briyani">
+            <p>Flavorful rice with spicy chicken.</p>
+            <h4>Rs. 350</h4>
+        </div>
+
+        <div class="menu-item">
+            <h3>Chicken Chowmein</h3>
+            <p>Price: Rs 200</p>
+         <button onclick="selectFood('Chicken Chowmein')">
+    Order Now
+</button>             <img src="chowmein.jpg" alt="Chicken Chowmein">
+            <p>Fresh noodles with vegetables.</p>
+            <h4>Rs. 200</h4>
+        </div>
+
+    </div>
+
+</section>
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>We would love to hear from you!</p>
+    <p>Phone: 9823344988</p>
+    <p>Location: Kathmandu, Nepal</p>
+    <p>Email: spicegarden2067@gmail.com<p>
+</section>
+<section class="order-form" id="order">
+    <h2>Place Your Order</h2>
+
+    <form onsubmit="placeOrder(event)">
+
+        <label>Your Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter phone number" required>
+
+        <label>Select Food</label>
+        <select id="food" required>
+    <option value="">Choose food</option>
+    <option>Chicken Momo</option>
+    <option>Chicken Biryani</option>
+    <option>Chicken Chowmein</option>
+</select>
+        <label>Quantity</label>
+        <input type="number" id="quantity" min="1" value="1" required>
+   <p> Total Price: Rs.<span id="total">0</span></p>
+
+        <label>Delivery Address</label>
+<textarea id="address" placeholder="Delivery Address" required></textarea>
+        <button type="submit">Submit Order</button>
+
+    </form>
+<a href="https://wa.me/+9779823344988" target="_blank" class="whatsapp-btn">
+    Chat with Us on WhatsApp
+</a>
+</section>
+<script>
+function selectFood(foodName) {
+    document.getElementById("food").value = foodName;
+
+    document.getElementById("order").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function calculateTotal() {
+    let food = document.getElementById("food").value;
+    let quantity = Number(document.getElementById("quantity").value);
+
+    let prices = {
+        "Chicken Momo": 180,
+        "Chicken Biryani": 350,
+        "Chicken Chowmein": 200
+    };
+
+    let total = (prices[food] || 0) * quantity;
+
+    document.getElementById("total").textContent = total;
+}
+
+document.getElementById("food").addEventListener("change", calculateTotal);
+document.getElementById("quantity").addEventListener("input", calculateTotal);
+calculateTotal();
+
+function placeOrder(event) {
+    event.preventDefault();
+
+    let name = document.querySelector(
+        '.order-form input[type="text"]'
+    ).value;
+
+    let food = document.getElementById("food").value;
+    let quantity = document.getElementById("quantity").value;
+    let total = document.getElementById("total").textContent;
+let address = document.getElementById("address").value;
+
+    alert(
+        "Thank you, " + name + "!\n" +
+        "Food: " + food + "\n" +
+        "Quantity: " + quantity + "\n" +
+        "Total: Rs. " + total
+    );
+
+    let phone = "9779823344988";
+
+    let message =
+        "Hello Spice Garden Restaurant!" +
+        "\nName: " + name +
+        "\nFood: " + food +
+        "\nQuantity: " + quantity +
+        "\nTotal: Rs. " + total +
+"\nDelivery Address: " + address;
+
+    let url = "https://wa.me/" + phone +
+              "?text=" + encodeURIComponent(message);
+
+    window.open(url, "_blank");
+}
+</script>
+<footer class="footer">
+    <h2>Spice Garden Restaurant</h2>
+    <p>Delicious food, happy moments.</p>
+    <p>Location: Kathmandu, Nepal</p>
+    <p>Contact: 9823344988</p>
+    <p>© 2026 Spice Garden. All rights reserved.</p>
+</footer>
+
+<button onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+        class="top-button">
+    ↑ Back to Top
+</button>
+
+         
+
+
+</body>
+
+
+
+</html>
